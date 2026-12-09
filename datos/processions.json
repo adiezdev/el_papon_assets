@@ -822,8 +822,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "o|dgpAho_sI?wAlBeAvRoItOcFjMZpC~P`NoFlIgDfb@eRbDyA`CeARK~F{BlJoD`@OpNuEfDy@|ZcD|Jh^e@hEdDtr@|@`Kz@Qz@QsCsTxPeGzP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}AbDoCs\\k_@sOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtAqa@bFbGhXtQnUvRJvC`UlA`Jwg@zQgBp@iFpBoEpEiD`EwAZPdC{I~CoATuEXeBFDaB{ITiCJcMxEwMjIqCjB_@J`El_@pC~P`NoFaNnFqC_QkM[uObFwRnImBdAg@V}@e\\h@d@XvINxENvE@|A?vA",
-                "longitud_m": 2334,
+                "polyline": "o|dgpAho_sI?wAlBeAvRoItOcFjMZpC~P`NoFlIgDfb@eRbDyA`CeARK~F{BlJoD`@OpNuEfDy@|ZcD|Jh^e@hEfE~g@xPeGzP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}AbDoCs\\k_@sOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtAqa@bFbGhXtQnUvRJvC`UlA`Jwg@zQgBp@iFpBoEpEiD`EwAZPdC{I~CoATuEXeBFDaB{ITiCJcMxEwMjIqCjB_@J`El_@pC~P`NoFaNnFqC_QkM[uObFwRnImBdAg@V}@e\\h@d@XvINxENvE@|A?vA",
+                "longitud_m": 2268,
                 "tramos": [
                     {
                         "nombre": "Plaza de Santo Martino",
@@ -853,112 +853,112 @@
                     {
                         "nombre": "Plaza de San Marcelo",
                         "desde_m": 438,
-                        "hasta_m": 535
+                        "hasta_m": 502
                     },
                     {
                         "nombre": "Hermandad Sacramental de Santa Marta y de la Sagrada Cena",
-                        "desde_m": 535,
-                        "hasta_m": 601
+                        "desde_m": 502,
+                        "hasta_m": 535
                     },
                     {
                         "nombre": "Plaza de San Marcelo",
-                        "desde_m": 601,
-                        "hasta_m": 668
+                        "desde_m": 535,
+                        "hasta_m": 602
                     },
                     {
                         "nombre": "Teatro",
-                        "desde_m": 668,
-                        "hasta_m": 695
+                        "desde_m": 602,
+                        "hasta_m": 629
                     },
                     {
                         "nombre": "Rúa",
-                        "desde_m": 695,
-                        "hasta_m": 930
+                        "desde_m": 629,
+                        "hasta_m": 864
                     },
                     {
                         "nombre": "Plaza de las Concepciones",
-                        "desde_m": 930,
-                        "hasta_m": 941
+                        "desde_m": 864,
+                        "hasta_m": 875
                     },
                     {
                         "nombre": "Fernández Cadórniga",
-                        "desde_m": 941,
-                        "hasta_m": 1048
+                        "desde_m": 875,
+                        "hasta_m": 982
                     },
                     {
                         "nombre": "Plaza de Don Gutierre",
-                        "desde_m": 1048,
-                        "hasta_m": 1097
+                        "desde_m": 982,
+                        "hasta_m": 1030
                     },
                     {
                         "nombre": "Zapaterías",
-                        "desde_m": 1097,
-                        "hasta_m": 1179
+                        "desde_m": 1030,
+                        "hasta_m": 1113
                     },
                     {
                         "nombre": "Plaza de San Martín",
-                        "desde_m": 1179,
-                        "hasta_m": 1222
+                        "desde_m": 1113,
+                        "hasta_m": 1156
                     },
                     {
                         "nombre": "Plegaria",
-                        "desde_m": 1222,
-                        "hasta_m": 1293
+                        "desde_m": 1156,
+                        "hasta_m": 1227
                     },
                     {
                         "nombre": "Plaza Mayor",
-                        "desde_m": 1293,
-                        "hasta_m": 1324
+                        "desde_m": 1227,
+                        "hasta_m": 1258
                     },
                     {
                         "nombre": "Mariano Domínguez Berrueta",
-                        "desde_m": 1324,
-                        "hasta_m": 1468
+                        "desde_m": 1258,
+                        "hasta_m": 1402
                     },
                     {
                         "nombre": "Plaza de Regla",
-                        "desde_m": 1468,
-                        "hasta_m": 1564
+                        "desde_m": 1402,
+                        "hasta_m": 1498
                     },
                     {
                         "nombre": "Sierra Pambley",
-                        "desde_m": 1564,
-                        "hasta_m": 1679
+                        "desde_m": 1498,
+                        "hasta_m": 1613
                     },
                     {
                         "nombre": "Ancha",
-                        "desde_m": 1679,
-                        "hasta_m": 1725
+                        "desde_m": 1613,
+                        "hasta_m": 1659
                     },
                     {
                         "nombre": "Cervantes",
-                        "desde_m": 1725,
-                        "hasta_m": 1853
+                        "desde_m": 1659,
+                        "hasta_m": 1787
                     },
                     {
                         "nombre": "Plaza Torres de Omaña",
-                        "desde_m": 1853,
-                        "hasta_m": 1905
+                        "desde_m": 1787,
+                        "hasta_m": 1839
                     },
                     {
                         "nombre": "Fernando González Regueral",
-                        "desde_m": 1905,
-                        "hasta_m": 1988
+                        "desde_m": 1839,
+                        "hasta_m": 1922
                     },
                     {
                         "nombre": "Plaza San Isidoro",
-                        "desde_m": 1988,
-                        "hasta_m": 2097
+                        "desde_m": 1922,
+                        "hasta_m": 2031
                     },
                     {
                         "nombre": "Sacramento",
-                        "desde_m": 2097,
-                        "hasta_m": 2254
+                        "desde_m": 2031,
+                        "hasta_m": 2188
                     },
                     {
                         "nombre": "Plaza Santo Martino",
-                        "desde_m": 2254,
-                        "hasta_m": 2334
+                        "desde_m": 2188,
+                        "hasta_m": 2268
                     }
                 ],
                 "paradas": [
@@ -980,17 +980,17 @@
                     {
                         "nombre": "Ofrenda floral al Cristo de Fuera de la Iglesia de San Martín",
                         "tipo": "acto",
-                        "along_m": 1257
+                        "along_m": 1191
                     },
                     {
                         "nombre": "Los Hermanos harán una estación de Penitencia",
                         "tipo": "acto",
-                        "along_m": 1516
+                        "along_m": 1450
                     },
                     {
                         "nombre": "Patio de la Real Basílica – Colegiata de San Isidoro",
                         "tipo": "entrada",
-                        "along_m": 2334
+                        "along_m": 2268
                     }
                 ]
             }
@@ -1503,8 +1503,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "sl~fpAbbxrIBlQ]bRzDtHzVqFpQeIbJy@rBxHVjDtA`HH`@J`@xAo@pI{CXs@tAhInAfEtAhCjBpBbKfG`HdGs@~@nDhFrCpEnAfBnAhBx@gCrOjSr\\j_@cDnCkF|AqD\\sJp@wNdA_Kx@kNhB_AJoC`@yS|CaEGoS~EoGx@n@jSpAdN?rI{PzEyPdGrCrTwBb@}@aKeDur@d@iE}Ji^UmAwJqu@mAaJwCaU_Kiv@qa@bFyNeKtKmD",
-                "longitud_m": 1333,
+                "polyline": "sl~fpAbbxrIBlQ]bRzDtHzVqFpQeIbJy@rBxHVjDtA`HH`@J`@xAo@pI{CXs@tAhInAfEtAhCjBpBbKfG`HdGs@~@nDhFrCpEnAfBnAhBx@gCrOjSr\\j_@cDnCkF|AqD\\sJp@wNdA_Kx@kNhB_AJoC`@yS|CaEGoS~EoGx@n@jSpAdN?rI{PzEyPdGgE_h@d@iE}Ji^UmAwJqu@mAaJwCaU_Kiv@qa@bFyNeKtKmD",
+                "longitud_m": 1267,
                 "tramos": [
                     {
                         "nombre": "La Sal",
@@ -1569,27 +1569,17 @@
                     {
                         "nombre": "Plaza de San Marcelo",
                         "desde_m": 740,
-                        "hasta_m": 871
-                    },
-                    {
-                        "nombre": "Hermandad Sacramental de Santa Marta y de la Sagrada Cena",
-                        "desde_m": 871,
-                        "hasta_m": 877
-                    },
-                    {
-                        "nombre": "Plaza de San Marcelo",
-                        "desde_m": 877,
-                        "hasta_m": 970
+                        "hasta_m": 904
                     },
                     {
                         "nombre": "Ancha",
-                        "desde_m": 970,
-                        "hasta_m": 1215
+                        "desde_m": 904,
+                        "hasta_m": 1149
                     },
                     {
                         "nombre": "Plaza de Regla",
-                        "desde_m": 1215,
-                        "hasta_m": 1333
+                        "desde_m": 1149,
+                        "hasta_m": 1267
                     }
                 ],
                 "paradas": [
@@ -1601,7 +1591,7 @@
                     {
                         "nombre": "Incorporación en el Antiguo Ayuntamiento de la Corporación Municipal",
                         "tipo": "acto",
-                        "along_m": 805
+                        "along_m": 822
                     }
                 ]
             }
@@ -2139,8 +2129,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "k}tfpA`p_sIqA_@aW}IiA[u@UmF_BkDw@cA?sEeG}BgCkAuAcFgEgFoCf@}SiAyM{CkZcC{LY}ASgBaAqBuE{GuNiNaWcVmAkAy@o@uYuGS_Hf@c_@g@qMgCmEoCyEgEoF_J_A_G[aCLkGv@cJbCcGnB[JFXXjBeC|@u@Tu@RsNzEeA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEdDtr@|@`KDf@ZdDLjBJxADhE?`CQh@l@fDEzBQlCWtAc@z@eAtAmAx@aB`@_EJ`B`A`Bb@dACnKa@xBMj@Op@[`@SnBy@jBgAz@g@hHgEnG{DxK{GfEiC`Ak@lCcBfCeB`EM~M|BhATdXdFhAT`Er@|Ev@pATtb@|HxP|Cz@NfEt@pI~AlATtF|@rDt@`@LfC~AtEv@lDLpADxE]|D]aAs[WyMa@yd@?cBBuDTqJZaDlF~At@ThAZ`W|IpA^",
-                "longitud_m": 2020,
+                "polyline": "k}tfpA`p_sIqA_@aW}IiA[u@UmF_BkDw@cA?sEeG}BgCkAuAcFgEgFoCf@}SiAyM{CkZcC{LY}ASgBaAqBuE{GuNiNaWcVmAkAy@o@uYuGS_Hf@c_@g@qMgCmEoCyEgEoF_J_A_G[aCLkGv@cJbCcGnB[JFXXjBeC|@u@Tu@RsNzEeA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEdDtr@|@`KDf@ZdDLjBJxADhE?`CQh@vHrXj@Op@[`@SnBy@jBgAz@g@hHgEnG{DxK{GfEiC`Ak@lCcBfCeB`EM~M|BhATdXdFhAT`Er@|Ev@pATtb@|HxP|Cz@NfEt@pI~AlATtF|@rDt@`@LfC~AtEv@lDLpADxE]|D]aAs[WyMa@yd@?cBBuDTqJZaDlF~At@ThAZ`W|IpA^",
+                "longitud_m": 1961,
                 "tramos": [
                     {
                         "nombre": "Corredera",
@@ -2215,37 +2205,37 @@
                     {
                         "nombre": "Plaza Santo Domingo",
                         "desde_m": 1253,
-                        "hasta_m": 1305
+                        "hasta_m": 1291
                     },
                     {
                         "nombre": "Independencia",
-                        "desde_m": 1305,
-                        "hasta_m": 1469
+                        "desde_m": 1291,
+                        "hasta_m": 1410
                     },
                     {
                         "nombre": "Santa Nonia",
-                        "desde_m": 1469,
-                        "hasta_m": 1739
+                        "desde_m": 1410,
+                        "hasta_m": 1680
                     },
                     {
                         "nombre": "Cofradía del Dulce Nombre de Jesús Nazareno",
-                        "desde_m": 1739,
-                        "hasta_m": 1798
+                        "desde_m": 1680,
+                        "hasta_m": 1740
                     },
                     {
                         "nombre": "Avenida Lancia",
-                        "desde_m": 1798,
-                        "hasta_m": 1809
+                        "desde_m": 1740,
+                        "hasta_m": 1750
                     },
                     {
                         "nombre": "Plaza de San Francisco",
-                        "desde_m": 1809,
-                        "hasta_m": 1949
+                        "desde_m": 1750,
+                        "hasta_m": 1890
                     },
                     {
                         "nombre": "Corredera",
-                        "desde_m": 1949,
-                        "hasta_m": 2020
+                        "desde_m": 1890,
+                        "hasta_m": 1961
                     }
                 ],
                 "paradas": [
@@ -2262,12 +2252,12 @@
                     {
                         "nombre": "Frente al pórtico del templo, encuentro de la Santísima Virgen con su Hijo en la Calle de la Amargura, en colaboración con la Cofradía Nuestra Señora de las Angustias y Soledad",
                         "tipo": "encuentro",
-                        "along_m": 1779
+                        "along_m": 1721
                     },
                     {
                         "nombre": "Iglesia de San Francisco",
                         "tipo": "entrada",
-                        "along_m": 2020
+                        "along_m": 1961
                     }
                 ]
             }
@@ -3212,8 +3202,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "wqvfpAxkbsIgCIuEw@gC_Ba@MpDoAtE@bDm@`Aa@tEuEGyEC{J_Aym@?_BC_E@sDNaE^uEcA?sEeG}BgCkAuAcFgEeC{AaBs@kb@gW_KeEqL_@bDoCs\\k_@sOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEdDtr@|@`KDf@ZdDLjBJxADhE?`CQh@l@fDEzBQlCWtAc@z@eAtAmAx@WnCnKa@xBMj@Op@[`@SnBy@jBgAz@g@hHgEnG{DxK{GfEiC`Ak@lCcBfCeB`EM~M|BhATdXdFhAT`Er@|Ev@pATtb@|HxP|Cz@NfEt@pI~AlATtF|@rDt@`@LfC~Ar@L",
-                "longitud_m": 1809,
+                "polyline": "wqvfpAxkbsIgCIuEw@gC_Ba@MpDoAtE@bDm@`Aa@tEuEGyEC{J_Aym@?_BC_E@sDNaE^uEcA?sEeG}BgCkAuAcFgEeC{AaBs@kb@gW_KeEqL_@bDoCs\\k_@sOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEdDtr@|@`KDf@ZdDLjBJxADhE?`CQh@vHrXj@Op@[`@SnBy@jBgAz@g@hHgEnG{DxK{GfEiC`Ak@lCcBfCeB`EM~M|BhATdXdFhAT`Er@|Ev@pATtb@|HxP|Cz@NfEt@pI~AlATtF|@rDt@`@LfC~Ar@L",
+                "longitud_m": 1776,
                 "tramos": [
                     {
                         "nombre": "Cofradía Dulce Nombre de Jesús Nazareno",
@@ -3288,22 +3278,22 @@
                     {
                         "nombre": "Plaza de Santo Domingo",
                         "desde_m": 1325,
-                        "hasta_m": 1361
+                        "hasta_m": 1363
                     },
                     {
                         "nombre": "Independencia",
-                        "desde_m": 1361,
-                        "hasta_m": 1516
+                        "desde_m": 1363,
+                        "hasta_m": 1483
                     },
                     {
                         "nombre": "Santa Nonia",
-                        "desde_m": 1516,
-                        "hasta_m": 1785
+                        "desde_m": 1483,
+                        "hasta_m": 1753
                     },
                     {
                         "nombre": "Cofradía Dulce Nombre de Jesús Nazareno",
-                        "desde_m": 1785,
-                        "hasta_m": 1809
+                        "desde_m": 1753,
+                        "hasta_m": 1776
                     }
                 ],
                 "paradas": [
@@ -3315,7 +3305,7 @@
                     {
                         "nombre": "capilla Santa Nonia",
                         "tipo": "entrada",
-                        "along_m": 1809
+                        "along_m": 1776
                     }
                 ]
             }
@@ -5072,8 +5062,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "klxfpAzrzrI{T_TcFhr@OnAyP|JsOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEdDtr@|@`Kz@Qz@QsCsTxPeGzP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}AbDoCs\\k_@xP}JNoAbFir@zT~S",
-                "longitud_m": 1618,
+                "polyline": "klxfpAzrzrI{T_TcFhr@OnAyP|JsOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEfE~g@xPeGzP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}AbDoCs\\k_@xP}JNoAbFir@zT~S",
+                "longitud_m": 1552,
                 "tramos": [
                     {
                         "nombre": "Plaza del Grano",
@@ -5133,47 +5123,47 @@
                     {
                         "nombre": "Plaza San Marcelo",
                         "desde_m": 893,
-                        "hasta_m": 989
+                        "hasta_m": 956
                     },
                     {
                         "nombre": "Hermandad Sacramental de Santa Marta y de la Sagrada Cena",
-                        "desde_m": 989,
-                        "hasta_m": 1055
+                        "desde_m": 956,
+                        "hasta_m": 989
                     },
                     {
                         "nombre": "Plaza San Marcelo",
-                        "desde_m": 1055,
-                        "hasta_m": 1123
+                        "desde_m": 989,
+                        "hasta_m": 1057
                     },
                     {
                         "nombre": "Teatro",
-                        "desde_m": 1123,
-                        "hasta_m": 1150
+                        "desde_m": 1057,
+                        "hasta_m": 1084
                     },
                     {
                         "nombre": "La Rúa",
-                        "desde_m": 1150,
-                        "hasta_m": 1384
+                        "desde_m": 1084,
+                        "hasta_m": 1318
                     },
                     {
                         "nombre": "Plaza de las Concepciones",
-                        "desde_m": 1384,
-                        "hasta_m": 1395
+                        "desde_m": 1318,
+                        "hasta_m": 1329
                     },
                     {
                         "nombre": "Fernández Cadórniga",
-                        "desde_m": 1395,
-                        "hasta_m": 1463
+                        "desde_m": 1329,
+                        "hasta_m": 1397
                     },
                     {
                         "nombre": "Juan II",
-                        "desde_m": 1463,
-                        "hasta_m": 1502
+                        "desde_m": 1397,
+                        "hasta_m": 1436
                     },
                     {
                         "nombre": "Plaza de Santa María del Camino",
-                        "desde_m": 1502,
-                        "hasta_m": 1618
+                        "desde_m": 1436,
+                        "hasta_m": 1552
                     }
                 ],
                 "paradas": [
@@ -5190,7 +5180,7 @@
                     {
                         "nombre": "Convento RR. MM. Benedictinas – Carbajalas",
                         "tipo": "entrada",
-                        "along_m": 1618
+                        "along_m": 1552
                     }
                 ]
             }
@@ -5383,8 +5373,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "k}tfpA`p_sIqA_@aW}IiA[u@UmF_BkDw@cA?wA?qEE{CTcEXyFZs@DmAPcN`A}DR_P~AcMbCea@hOmAj@iCfAqCbAcGxB{ExBiAh@aGrC_Ad@yPjJkA`BgCdBmCbBaAj@gEhCyKzGoGzDiHfE{@f@kBfAoBx@a@Rq@Zk@NyBLoK`@eABaBc@aBaA}@m@{@mALnCCtCOvCk@~ByB|I}CfMoBvHo@dCmJb^i@xBUz@uA`FeAhAq@jCsEzQsBpLsCnL}CdMgJ`^BxDVdEtBlDnArEhBQvBy@fa@}NlHmCgEsVeHqa@~k@iTn_@kNaVgzAe@}C]sBj@Op@[`@SnBy@jBgAz@g@hHgEOgAi@mDqF{]_Fw[zP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}ApL^~JdEjb@fW`Br@dCzAbFfEjAtA|BfCrEdGbA?jDv@lF~At@ThAZ`W|IpA^",
-                "longitud_m": 2099,
+                "polyline": "k}tfpA`p_sIqA_@aW}IiA[u@UmF_BkDw@cA?wA?qEE{CTcEXyFZs@DmAPcN`A}DR_P~AcMbCea@hOmAj@iCfAqCbAcGxB{ExBiAh@aGrC_Ad@yPjJkA`BgCdBmCbBaAj@gEhCyKzGoGzDiHfE{@f@kBfAoBx@a@Rq@Zk@NwHsXu@}BWk@k@c@m@c@y@[gAOgAA}@jCgAj@q@~@s@fAg@zASzAWfCLrAVnAt@`CLnCCtCOvCk@~ByB|I}CfMoBvHo@dCmJb^i@xBUz@uA`FeAhAq@jCsEzQsBpLsCnL}CdMgJ`^BxDVdEtBlDnArEhBQvBy@fa@}NlHmCgEsVeHqa@~k@iTn_@kNaVgzAe@}C]sBj@Op@[`@SnBy@jBgAz@g@hHgEOgAi@mDqF{]_Fw[zP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}ApL^~JdEjb@fW`Br@dCzAbFfEjAtA|BfCrEdGbA?jDv@lF~At@ThAZ`W|IpA^",
+                "longitud_m": 2155,
                 "tramos": [
                     {
                         "nombre": "Corredera",
@@ -5399,87 +5389,87 @@
                     {
                         "nombre": "Independencia",
                         "desde_m": 142,
-                        "hasta_m": 580
+                        "hasta_m": 535
                     },
                     {
                         "nombre": "Plaza de Santo Domingo",
-                        "desde_m": 580,
-                        "hasta_m": 588
+                        "desde_m": 535,
+                        "hasta_m": 644
                     },
                     {
                         "nombre": "Gran Vía de San Marcos",
-                        "desde_m": 588,
-                        "hasta_m": 892
+                        "desde_m": 644,
+                        "hasta_m": 948
                     },
                     {
                         "nombre": "Plaza de la Inmaculada",
-                        "desde_m": 892,
-                        "hasta_m": 912
+                        "desde_m": 948,
+                        "hasta_m": 968
                     },
                     {
                         "nombre": "Alférez Provisional",
-                        "desde_m": 912,
-                        "hasta_m": 1007
+                        "desde_m": 968,
+                        "hasta_m": 1063
                     },
                     {
                         "nombre": "San Agustín",
-                        "desde_m": 1007,
-                        "hasta_m": 1088
+                        "desde_m": 1063,
+                        "hasta_m": 1144
                     },
                     {
                         "nombre": "Alfonso V",
-                        "desde_m": 1088,
-                        "hasta_m": 1234
+                        "desde_m": 1144,
+                        "hasta_m": 1290
                     },
                     {
                         "nombre": "Ordoño II",
-                        "desde_m": 1234,
-                        "hasta_m": 1372
+                        "desde_m": 1290,
+                        "hasta_m": 1428
                     },
                     {
                         "nombre": "Independencia",
-                        "desde_m": 1372,
-                        "hasta_m": 1415
+                        "desde_m": 1428,
+                        "hasta_m": 1471
                     },
                     {
                         "nombre": "Legión VII",
-                        "desde_m": 1415,
-                        "hasta_m": 1508
+                        "desde_m": 1471,
+                        "hasta_m": 1564
                     },
                     {
                         "nombre": "Plaza de San Marcelo",
-                        "desde_m": 1508,
-                        "hasta_m": 1575
+                        "desde_m": 1564,
+                        "hasta_m": 1631
                     },
                     {
                         "nombre": "Teatro",
-                        "desde_m": 1575,
-                        "hasta_m": 1602
+                        "desde_m": 1631,
+                        "hasta_m": 1658
                     },
                     {
                         "nombre": "Rúa",
-                        "desde_m": 1602,
-                        "hasta_m": 1837
+                        "desde_m": 1658,
+                        "hasta_m": 1893
                     },
                     {
                         "nombre": "Plaza de las Concepciones",
-                        "desde_m": 1837,
-                        "hasta_m": 1861
+                        "desde_m": 1893,
+                        "hasta_m": 1917
                     },
                     {
                         "nombre": "San Francisco",
-                        "desde_m": 1861,
-                        "hasta_m": 1969
+                        "desde_m": 1917,
+                        "hasta_m": 2025
                     },
                     {
                         "nombre": "Plaza de San Francisco",
-                        "desde_m": 1969,
-                        "hasta_m": 2028
+                        "desde_m": 2025,
+                        "hasta_m": 2084
                     },
                     {
                         "nombre": "Corredera",
-                        "desde_m": 2028,
-                        "hasta_m": 2099
+                        "desde_m": 2084,
+                        "hasta_m": 2155
                     }
                 ],
                 "paradas": [
@@ -5491,12 +5481,12 @@
                     {
                         "nombre": "Rezo comunitario de la Salve",
                         "tipo": "acto",
-                        "along_m": 902
+                        "along_m": 958
                     },
                     {
                         "nombre": "Iglesia de San Francisco",
                         "tipo": "entrada",
-                        "along_m": 2099
+                        "along_m": 2155
                     }
                 ]
             }
@@ -6697,8 +6687,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "_b~fpAxj`sI{AkLxPeG~Ev[pFz]h@lDNfAiHfE{@f@kBfAoBx@a@Rq@Zk@NyBLoK`@eABaBc@aBaA~DK`Ba@lAy@dAuAb@{@VuAPmCD{Bm@gDPi@?aCEiEKyAMkB[eDEg@}@aKeDur@d@iE}Ji^UmAwJqu@mAaJd\\kx@zVqFpQeIbJy@rBxHsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtAqa@bFyNeKeSdMpAhMvAhYj@nEWrAsIjGXrBI|B_ArCaEhDApO?nHiLaCmP}BgLpAeX`CiAz@VzOeC~BpApT|D?tClNzJsFzE}A`FyA`El_@pC~P`NoFrDnS`CpMdDnQbBdC_@_C_@yBtBcMd}@ka@jFaCdG}BrUmEvGeB",
-                "longitud_m": 2001,
+                "polyline": "_b~fpAxj`sI{AkLxPeG~Ev[pFz]h@lDNfAiHfE{@f@kBfAoBx@a@Rq@Zk@NwHsXPi@?aCEiEKyAMkB[eDEg@}@aKeDur@d@iE}Ji^UmAwJqu@mAaJd\\kx@zVqFpQeIbJy@rBxHsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtAqa@bFyNeKeSdMpAhMvAhYj@nEWrAsIjGXrBI|B_ArCaEhDApO?nHiLaCmP}BgLpAeX`CiAz@VzOeC~BpApT|D?tClNzJsFzE}A`FyA`El_@pC~P`NoFrDnS`CpMdDnQbBdC_@_C_@yBtBcMd}@ka@jFaCdG}BrUmEvGeB",
+                "longitud_m": 1942,
                 "tramos": [
                     {
                         "nombre": "Plaza de San Marcelo",
@@ -6713,102 +6703,102 @@
                     {
                         "nombre": "Independencia",
                         "desde_m": 145,
-                        "hasta_m": 232
+                        "hasta_m": 188
                     },
                     {
                         "nombre": "Santo Domingo",
-                        "desde_m": 232,
-                        "hasta_m": 284
+                        "desde_m": 188,
+                        "hasta_m": 226
                     },
                     {
                         "nombre": "San Marcelo",
-                        "desde_m": 284,
-                        "hasta_m": 410
+                        "desde_m": 226,
+                        "hasta_m": 351
                     },
                     {
                         "nombre": "Ancha",
-                        "desde_m": 410,
-                        "hasta_m": 549
+                        "desde_m": 351,
+                        "hasta_m": 490
                     },
                     {
                         "nombre": "Varillas",
-                        "desde_m": 549,
-                        "hasta_m": 640
+                        "desde_m": 490,
+                        "hasta_m": 582
                     },
                     {
                         "nombre": "Cardiles",
-                        "desde_m": 640,
-                        "hasta_m": 684
+                        "desde_m": 582,
+                        "hasta_m": 625
                     },
                     {
                         "nombre": "Platerías",
-                        "desde_m": 684,
-                        "hasta_m": 739
+                        "desde_m": 625,
+                        "hasta_m": 681
                     },
                     {
                         "nombre": "Plegaria",
-                        "desde_m": 739,
-                        "hasta_m": 817
+                        "desde_m": 681,
+                        "hasta_m": 758
                     },
                     {
                         "nombre": "Plaza Mayor",
-                        "desde_m": 817,
-                        "hasta_m": 849
+                        "desde_m": 758,
+                        "hasta_m": 790
                     },
                     {
                         "nombre": "Mariano Domínguez Berrueta",
-                        "desde_m": 849,
-                        "hasta_m": 992
+                        "desde_m": 790,
+                        "hasta_m": 934
                     },
                     {
                         "nombre": "Plaza de Regla",
-                        "desde_m": 992,
-                        "hasta_m": 1120
+                        "desde_m": 934,
+                        "hasta_m": 1062
                     },
                     {
                         "nombre": "Pablo Flórez",
-                        "desde_m": 1120,
-                        "hasta_m": 1161
+                        "desde_m": 1062,
+                        "hasta_m": 1102
                     },
                     {
                         "nombre": "San Pelayo",
-                        "desde_m": 1161,
-                        "hasta_m": 1313
+                        "desde_m": 1102,
+                        "hasta_m": 1255
                     },
                     {
                         "nombre": "Serranos",
-                        "desde_m": 1313,
-                        "hasta_m": 1443
+                        "desde_m": 1255,
+                        "hasta_m": 1384
                     },
                     {
                         "nombre": "Corral de San Guisán",
-                        "desde_m": 1443,
-                        "hasta_m": 1535
+                        "desde_m": 1384,
+                        "hasta_m": 1476
                     },
                     {
                         "nombre": "Descalzos",
-                        "desde_m": 1535,
-                        "hasta_m": 1571
+                        "desde_m": 1476,
+                        "hasta_m": 1512
                     },
                     {
                         "nombre": "Plaza de San Isidoro",
-                        "desde_m": 1571,
-                        "hasta_m": 1731
+                        "desde_m": 1512,
+                        "hasta_m": 1672
                     },
                     {
                         "nombre": "Cofradía de las Siete Palabras de Jesús en la Cruz",
-                        "desde_m": 1731,
-                        "hasta_m": 1764
+                        "desde_m": 1672,
+                        "hasta_m": 1706
                     },
                     {
                         "nombre": "Ruiz de Salazar",
-                        "desde_m": 1764,
-                        "hasta_m": 1985
+                        "desde_m": 1706,
+                        "hasta_m": 1926
                     },
                     {
                         "nombre": "Plaza de San Marcelo",
-                        "desde_m": 1985,
-                        "hasta_m": 2001
+                        "desde_m": 1926,
+                        "hasta_m": 1942
                     }
                 ],
                 "paradas": []
@@ -7255,8 +7245,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "qvsfpAj{_sIeFm@}@KkFo@_F{@{PcFaW}IiA[u@UmF_BkDw@cA?sEeG}BgCkAuAcFgEeC{AaBs@kb@gW_KeEqL_@bDoCs\\k_@sOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEdDtr@|@`Kz@Qz@QsCsTxPeGzP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}ApL^~JdEjb@fW`Br@dCzAbFfEjAtA|BfCrEdGbA?jDv@lF~At@ThAZ`W|IzPbF~Ez@jFn@|@JdFl@",
-                "longitud_m": 1973,
+                "polyline": "qvsfpAj{_sIeFm@}@KkFo@_F{@{PcFaW}IiA[u@UmF_BkDw@cA?sEeG}BgCkAuAcFgEeC{AaBs@kb@gW_KeEqL_@bDoCs\\k_@sOkSy@fCoAiBoAgBsCqEoDiFr@_AaHeGcKgGkBqBuAiCoAgEuAiIYr@qIzCyAn@Ka@Ia@uAaHWkDsByH}@eEkG}YKg@dA]eA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtA~Jhv@vC`UlA`JvJpu@TlA|Jh^e@hEfE~g@xPeGzP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}ApL^~JdEjb@fW`Br@dCzAbFfEjAtA|BfCrEdGbA?jDv@lF~At@ThAZ`W|IzPbF~Ez@jFn@|@JdFl@",
+                "longitud_m": 1907,
                 "tramos": [
                     {
                         "nombre": "Corredera",
@@ -7326,47 +7316,47 @@
                     {
                         "nombre": "Plaza de San Marcelo",
                         "desde_m": 1149,
-                        "hasta_m": 1245
+                        "hasta_m": 1212
                     },
                     {
                         "nombre": "Hermandad Sacramental de Santa Marta y de la Sagrada Cena",
-                        "desde_m": 1245,
-                        "hasta_m": 1312
+                        "desde_m": 1212,
+                        "hasta_m": 1246
                     },
                     {
                         "nombre": "Plaza de San Marcelo",
-                        "desde_m": 1312,
-                        "hasta_m": 1379
+                        "desde_m": 1246,
+                        "hasta_m": 1313
                     },
                     {
                         "nombre": "Teatro",
-                        "desde_m": 1379,
-                        "hasta_m": 1406
+                        "desde_m": 1313,
+                        "hasta_m": 1340
                     },
                     {
                         "nombre": "Rúa",
-                        "desde_m": 1406,
-                        "hasta_m": 1641
+                        "desde_m": 1340,
+                        "hasta_m": 1575
                     },
                     {
                         "nombre": "Plaza de las Concepciones",
-                        "desde_m": 1641,
-                        "hasta_m": 1665
+                        "desde_m": 1575,
+                        "hasta_m": 1599
                     },
                     {
                         "nombre": "San Francisco",
-                        "desde_m": 1665,
-                        "hasta_m": 1772
+                        "desde_m": 1599,
+                        "hasta_m": 1706
                     },
                     {
                         "nombre": "Plaza de San Francisco",
-                        "desde_m": 1772,
-                        "hasta_m": 1832
+                        "desde_m": 1706,
+                        "hasta_m": 1765
                     },
                     {
                         "nombre": "Corredera",
-                        "desde_m": 1832,
-                        "hasta_m": 1973
+                        "desde_m": 1765,
+                        "hasta_m": 1907
                     }
                 ],
                 "paradas": [
@@ -7383,7 +7373,7 @@
                     {
                         "nombre": "Plaza de los Donantes de Sangre",
                         "tipo": "entrada",
-                        "along_m": 1973
+                        "along_m": 1907
                     }
                 ]
             }
@@ -8332,8 +8322,8 @@
             {
                 "id": "procesion",
                 "nombre": "Procesión",
-                "polyline": "wqvfpAxkbsIgCIuEw@gC_Ba@MpDoAtE@bDm@`Aa@tEuEGyEC{J_Aym@?_BC_E@sDNaE^uEcA?sEeG}BgCkAuAcFgEeC{AaBs@f@}SiAyM{CkZcC{LY}ASgBaAqBuE{GuNiNaWcVmAkAy@o@uYuGS_Hf@c_@g@qMgCmEoCyEgEoF_J_A_G[aCLkGv@cJbCcGnB[JFXXjBeC|@u@Tu@RsNzEeA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtAqa@bFyNeKeC}Oo^tI}I[caBra@u]zI{@v@zDjZfF|MjJvT`@|CUF@tABdEt@nBkAx@_HhFqCvB^r@xAtFtC`GLSx@~BrArD\\v@\\v@lCfHzBbGfA`DlKyAzB[bBWl@h@h@d@XvINxENvE@|AlBeAvRoItOcFjMZpC~P`NoFlIgDfb@eRbDyA`CeARK~F{BlJoD`@OpNuEfDy@|ZcD|Jh^e@hEdDtr@|@`KDf@ZdDLjBJxADhE?`CQh@l@fDEzBQlCWtAc@z@eAtAmAx@aB`@_EJ`B`A`Bb@dACnKa@xBMj@Op@[`@SnBy@jBgAz@g@hHgEOgAi@mDqF{]_Fw[lc@aMtAm@GuJ_TtHqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}ApL^~JdEjb@fW`Br@dCzAbFfEjAtA|BfCrEdGbA?_@tEO`EArDB~D?~A~@xm@BzJFxE",
-                "longitud_m": 3260,
+                "polyline": "wqvfpAxkbsIgCIuEw@gC_Ba@MpDoAtE@bDm@`Aa@tEuEGyEC{J_Aym@?_BC_E@sDNaE^uEcA?sEeG}BgCkAuAcFgEeC{AaBs@f@}SiAyM{CkZcC{LY}ASgBaAqBuE{GuNiNaWcVmAkAy@o@uYuGS_Hf@c_@g@qMgCmEoCyEgEoF_J_A_G[aCLkGv@cJbCcGnB[JFXXjBeC|@u@Tu@RsNzEeA\\eAZwEzA]yAW_A[JiGpBc[xBuPv@aXpAb@zCz@`HRvAVpBoAtAqa@bFyNeKeC}Oo^tI}I[caBra@u]zI{@v@zDjZfF|MjJvT`@|CUF@tABdEt@nBkAx@_HhFqCvB^r@xAtFtC`GLSx@~BrArD\\v@\\v@lCfHzBbGfA`DlKyAzB[bBWl@h@h@d@XvINxENvE@|AlBeAvRoItOcFjMZpC~P`NoFlIgDfb@eRbDyA`CeARK~F{BlJoD`@OpNuEfDy@|ZcD|Jh^e@hEdDtr@|@`KDf@ZdDLjBJxADhE?`CQh@vHrXj@Op@[`@SnBy@jBgAz@g@hHgEOgAi@mDqF{]_Fw[zP{E?sIqAeNo@kSnGy@nS_F`EFxS}CnCa@~@KjNiB~Jy@vNeArJq@pD]jF}ApL^~JdEjb@fW`Br@dCzAbFfEjAtA|BfCrEdGbA?_@tEO`EArDB~D?~A~@xm@BzJFxE",
+                "longitud_m": 3121,
                 "tramos": [
                     {
                         "nombre": "Cofradía del Dulce Nombre de Jesús Nazareno",
@@ -8463,47 +8453,47 @@
                     {
                         "nombre": "Plaza de Santo Domingo",
                         "desde_m": 2315,
-                        "hasta_m": 2367
+                        "hasta_m": 2353
                     },
                     {
                         "nombre": "Independencia",
-                        "desde_m": 2367,
-                        "hasta_m": 2455
+                        "desde_m": 2353,
+                        "hasta_m": 2396
                     },
                     {
                         "nombre": "Legión VII",
-                        "desde_m": 2455,
-                        "hasta_m": 2547
+                        "desde_m": 2396,
+                        "hasta_m": 2489
                     },
                     {
                         "nombre": "Plaza de San Marcelo",
-                        "desde_m": 2547,
-                        "hasta_m": 2695
+                        "desde_m": 2489,
+                        "hasta_m": 2556
                     },
                     {
                         "nombre": "Teatro",
-                        "desde_m": 2695,
-                        "hasta_m": 2722
+                        "desde_m": 2556,
+                        "hasta_m": 2583
                     },
                     {
                         "nombre": "Rúa",
-                        "desde_m": 2722,
-                        "hasta_m": 2957
+                        "desde_m": 2583,
+                        "hasta_m": 2818
                     },
                     {
                         "nombre": "Plaza de las Concepciones",
-                        "desde_m": 2957,
-                        "hasta_m": 2981
+                        "desde_m": 2818,
+                        "hasta_m": 2842
                     },
                     {
                         "nombre": "San Francisco",
-                        "desde_m": 2981,
-                        "hasta_m": 3088
+                        "desde_m": 2842,
+                        "hasta_m": 2949
                     },
                     {
                         "nombre": "Plaza Jardín de San Francisco",
-                        "desde_m": 3088,
-                        "hasta_m": 3260
+                        "desde_m": 2949,
+                        "hasta_m": 3121
                     }
                 ],
                 "paradas": [
@@ -10030,8 +10020,8 @@
             {
                 "id": "principal",
                 "nombre": null,
-                "polyline": "_o`gpArcwrImC{SaBn@c@wD~FwAhEcA`@GxHt_@Z`DzD~XHh@`XqAtPw@b[yBhGqBZKV~@\\xAvE{AdA[dA]eA\\Jf@jG|Y|@dErBxHVjDtA`HH`@J`@xAo@pI{CXs@tAhInAfEtAhCjBpBbKfG`HdGs@~@nDhFrCpEnAfBnAhBx@gCrOjSr\\j_@cDnCkF|AqD\\sJp@wNdA_Kx@kNhB_AJoC`@yS|CaEGoS~EoGx@n@jSpAdN?rI{PzEyPdGrCrTwBb@}@aKeDur@d@iE}Ji^UmAwJqu@mAaJwCaU_Kiv@qa@bFcCeB",
-                "longitud_m": 1506,
+                "polyline": "_o`gpArcwrImC{SaBn@c@wD~FwAhEcA`@GxHt_@Z`DzD~XHh@`XqAtPw@b[yBhGqBZKV~@\\xAvE{AdA[dA]eA\\Jf@jG|Y|@dErBxHVjDtA`HH`@J`@xAo@pI{CXs@tAhInAfEtAhCjBpBbKfG`HdGs@~@nDhFrCpEnAfBnAhBx@gCrOjSr\\j_@cDnCkF|AqD\\sJp@wNdA_Kx@kNhB_AJoC`@yS|CaEGoS~EoGx@n@jSpAdN?rI{PzEyPdGgE_h@d@iE}Ji^UmAwJqu@mAaJwCaU_Kiv@qa@bFcCeB",
+                "longitud_m": 1440,
                 "tramos": [
                     {
                         "nombre": "Plaza de Regla",
@@ -10091,27 +10081,17 @@
                     {
                         "nombre": "Plaza de San Marcelo",
                         "desde_m": 961,
-                        "hasta_m": 1091
-                    },
-                    {
-                        "nombre": "Hermandad Sacramental de Santa Marta y de la Sagrada Cena",
-                        "desde_m": 1091,
-                        "hasta_m": 1098
-                    },
-                    {
-                        "nombre": "Plaza de San Marcelo",
-                        "desde_m": 1098,
-                        "hasta_m": 1191
+                        "hasta_m": 1125
                     },
                     {
                         "nombre": "Ancha",
-                        "desde_m": 1191,
-                        "hasta_m": 1435
+                        "desde_m": 1125,
+                        "hasta_m": 1369
                     },
                     {
                         "nombre": "Plaza de Regla",
-                        "desde_m": 1435,
-                        "hasta_m": 1506
+                        "desde_m": 1369,
+                        "hasta_m": 1440
                     }
                 ],
                 "paradas": [
@@ -10138,12 +10118,12 @@
                     {
                         "nombre": "Entrega del fuego en la Parroquia de San Marcelo",
                         "tipo": "acto",
-                        "along_m": 1026
+                        "along_m": 1043
                     },
                     {
                         "nombre": "Entrega del fuego; Vigilia Pascual a las 23:00",
                         "tipo": "acto",
-                        "along_m": 1506,
+                        "along_m": 1440,
                         "hora": "23:00"
                     }
                 ]
